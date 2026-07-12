@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+
+# Environment
+.env
+backend/.env
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data (user-uploaded + generated)
+backend/data/uploads/
+backend/data/jobs/
+backend/data/kg/
+backend/data/*.json
+backend/data/*.jsonl
+
+# MinerU
+mineru_mvp/.venv/
+mineru_mvp/output/
+
+# LangExtract
+langextract_src/.venv/
+
+# Logs
+*.log
